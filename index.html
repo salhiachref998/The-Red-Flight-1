@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Red Flight - رحلة في أعماق الكيمياء الحيوية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="new-sections.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+
+        <video class="hero-video-bg" src="video5989863439424561367 (1).mp4" autoplay loop muted playsinline></video>
+        <div class="hero-bg">
+            <div class="glow-orb glow-1"></div>
+            <div class="glow-orb glow-2"></div>
+            <div class="glow-orb glow-3"></div>
+        </div>
+
+        <div class="particles" id="particles"></div>
+
+        <div class="hero-content">
+            <div class="hero-icons">
+                <div class="icon-wrapper heart-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </div>
+                <div class="icon-wrapper droplet-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                    </svg>
+                </div>
+                <div class="icon-wrapper activity-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                </div>
+            </div>
+
+            <h1 class="hero-title">The Red Flight</h1>
+            <p class="hero-subtitle">رحلة في أعماق الجسد.. اكتشف كيمياء الأداء من النبضة الأولى حتى خط النهاية</p>
+            <button class="cta-button" onclick="scrollToAbout()">احجز تذكرتك للرحلة الآن</button>
+
+            <div class="scroll-indicator">
+                <svg class="arrow-down" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-header fade-in">
+                <div class="sparkle-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2v20M17 7l-5-5-5 5M17 17l-5 5-5-5"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                </div>
+                <h2 class="section-title">ما هي "الرحلة الحمراء"؟</h2>
+            </div>
+              <div class="about-card fade-in">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <p class="about-text">
+                        الأداء الرياضي ليس مجرد حركة أقدام، بل هو <span class="highlight-red">سيمفونية من التفاعلات البيوكيميائية المعقدة</span>. في هذا الحدث التفاعلي، ستتقمص دور <span class="highlight-rose">"الطائرة الحمراء"</span> (كرية الدم الحمراء) لتخوض رحلة حية داخل أجهزة جسمك، من القلب والرئتين وصولاً إلى إنتاج الطاقة في العضلات، وانتهاءً بأسمى صور العطاء: <span class="highlight-dark">التبرع بالدم</span>.
+                    </p>
+                    <div class="dots-animation">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stations Section -->
+    <div class="section">
+      <div class="container-medium">
+        <div class="padding-vertical">
+          <div class="max-width-large">
+            <h1 class="heading">رحلة الإمداد من الخلية إلى الشريان</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-section vertical-section section">
+      <div class="wrapper">
+        <div role="list" class="list">
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h1 class="item_number">1</h1>
+              <div class="simple-card">
+                <div class="card-title">عالم الأيض (The Metabolism Hub)</div>
+                <div class="card-content">الأيض هو مجموع العمليات الكيميائية التي تحدث داخل جسمك لتحويل الغذاء والأكسجين إلى طاقة. في هذه المحطة، نلقي نظرة شاملة على كيفية استعداد الجسم بيوكيميائياً لبدء المجهود البدني، ودور الدم كوسط حيوي لربط جميع الأعضاء ببعضها.</div>
+              </div>
+            </div>
+            <video
+              src="الايض.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h2 class="item_number">2</h2>
+              <div class="simple-card">
+                <div class="card-title">القلب: نقطة التوزيع المركزية</div>
+                <div class="card-content">عند بداية الجري، يرسل الدماغ إشارات لزيادة التدفق الدموي. الكيمياء الحيوية هنا تفسر كيف تؤدي الهرمونات مثل الأدرينالين إلى زيادة سرعة نبضات القلب وقوة انقباضه، لضمان وصول الطائرات الحمراء إلى العضلات في أسرع وقت ممكن.</div>
+              </div>
+            </div>
+            <video
+              src="القلب.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h2 class="item_number">3</h2>
+              <div class="simple-card">
+                <div class="card-title">الرئتان: حيث تلتقي الكيمياء بالهواء</div>
+                <div class="card-content">في الحويصلات الهوائية، ينتقل الأكسجين من الهواء إلى الدم عبر عملية الانتشار. نركز هنا على ضغط الأكسجين وكيف ينجذب جزيء O₂ كيميائياً ليرتبط بالهيموجلوبين، محولاً الدم من دم غير مؤكسج إلى شحنة طاقة جاهزة للانطلاق.</div>
+              </div>
+            </div>
+            <video
+              src="الرئتان.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h2 class="item_number">4</h2>
+              <div class="simple-card">
+                <div class="card-title">الدم: الناقل الذكي</div>
+                <div class="card-content">الهيموجلوبين هو البروتين النجم داخل كريات الدم الحمراء. وظيفته ليست فقط حمل الأكسجين، بل الحفاظ على توازن درجة الحموضة (pH) في الدم. في هذه المرحلة، نكتشف كيف يتخلى الهيموجلوبين عن الأكسجين بمجرد وصوله إلى الأنسجة التي تحتاجه بشدة (تأثير بور - Bohr Effect).</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <video
+              src="الدم.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+  <div class="section">
+      <div class="container-medium">
+        <div class="padding-vertical">
+          <div class="max-width-large">
+            <h1 class="heading">"المحرك البشري: الطاقة، التوازن، والأثر"</h1>
+          </div>
+        </div>
+      </div>
+  </div>
+    <div class="scroll-section horizontal-section section">
+      <div class="wrapper">
+        <div role="list" class="list">
+         <div role="listitem" class="item">
+          <div class="item_content">
+              <h2 class="item_number">5</h2>
+              <h2>مفاعل الطاقة
+                العضلة: مصنع الـ ATP</h2>
+              <p class="item_p">
+               هذه هي ذروة الرحلة. داخل الميتوكندريا، يتم تفكيك الجلوكوز لإنتاج جزيئات ATP (أدينوسين ثلاثي الفوسفات). نمر عبر مراحل معقدة: تحلل السكر لإنتاج طاقة سريعة، دورة كريبس لانتزاع الإلكترونات الغنية بالطاقة، وسلسلة التنفس المرحلة النهائية التي تنتج أكبر كمية من الطاقة باستخدام الأكسجين.
+              </p>
+    </div>
+            <video
+              src="ميتوكوندري.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h2 class="item_number">6</h2>
+              <h2>منطقة الضغط العالي
+اللاكتات: حقيقة التعب العضلي</h2>
+              <p class="item_p">
+عندما يزداد الجهد ويقل الأكسجين، تلجأ العضلة للمسار اللاهوائي. ينتج عن ذلك اللاكتات وزيادة في حموضة الوسط العضلي. هذا التغير الكيميائي هو الذي يرسل إشارات الدماغ بالشعور بـ الحرقان والتعب، وهو آلية دفاعية لحماية عضلاتك من التلف.
+              </p>
+            </div>
+            <video
+              src="sport.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h2 class="item_number">7</h2>
+              <h2>
+                الهبوط والتعافي
+الاسترجاع: كيمياء العودة للتوازن
+              </h2>
+              <p class="item_p">
+بعد التوقف، يظل تنفسك سريعاً لفترة؛ هذا ما يسمى بـ الدين الأكسجيني. يستخدم الجسم هذا الأكسجين الإضافي لإعادة تدوير اللاكتات وتحويله مرة أخرى إلى طاقة أو تخزينه كجلوكوز في الكبد (دورة كوري - Cori Cycle)، وإعادة شحن مخازن الـ ATP المستنفدة.
+              </p>
+            </div>
+            <video
+              src="العودة.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+          <div role="listitem" class="item">
+            <div class="item_content">
+              <h2 class="item_number">8</h2>
+              <h2>المحطة الختامية
+التبرع بالدم: استدامة الحياة</h2>
+              <p class="item_p">
+كريات الدم الحمراء لها عمر محدد (120 يوماً). التبرع بالدم يحفز نخاع العظم على إنتاج خلايا جديدة وأكثر كفاءة في نقل الأكسجين. من الناحية البيوكيميائية، أنت تساعد جسمك على التجدد، وتمنح الآخرين طائرات حمراء قد تكون هي الفارق بين الحياة والموت.
+              </p>
+            </div>
+            <video
+              src="التبرع.mp4"
+              loading="lazy"
+              autoplay
+              muted
+              loop
+              class="item_media"
+            ></video>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="padding-global">
+        <div class="container-medium">
+          <div class="padding-vertical">
+            <div class="max-width-large">
+              <h1 class="heading">"تخطي الأفق: رحلة دمك لم تنتهِ هنا.. بل بدأت الآن"!!</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comparison Section: عادي vs محترف -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title comparison-title">المقارنة الشيقة: الجسم العادي vs الرياضي المحترف</h2>
+                <p class="comparison-subtitle">رحلة الدم تختلف عندما يصبح الجسم "طائرة سباق"</p>
+            </div>
+            
+            <div class="comparison-table fade-in">
+                <div class="comparison-row header-row">
+                    <div class="comparison-cell feature-cell">الميزة الكيميائية</div>
+                    <div class="comparison-cell">الشخص العادي</div>
+                    <div class="comparison-cell">الرياضي المحترف</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell feature-cell">💗 حجم القلب</div>
+                    <div class="comparison-cell">محرك قياسي (70-80 نبضة/دقيقة)</div>
+                    <div class="comparison-cell">توربو (45-50 نبضة/دقيقة - ضخ أكثر فاعلية)</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell feature-cell">✈️ كريات الدم الحمراء</div>
+                    <div class="comparison-cell">طبيعي (4.5-5.5 ملايين/ميكروليتر)</div>
+                    <div class="comparison-cell">مكثّف (6-7 ملايين - حمل أكسجين أكثر)</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell feature-cell">🔥 عتبة اللاكتات</div>
+                    <div class="comparison-cell">يصل للتعب بسرعة</div>
+                    <div class="comparison-cell">يتأخر الشعور بالحرقان (كفاءة أكسجينية عالية)</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell feature-cell">⚙️ الميتوكندريا</div>
+                    <div class="comparison-cell">مصانع طاقة محدودة</div>
+                    <div class="comparison-cell">مدن صناعية عملاقة (300-400 ميتوكندريا/خلية)</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-cell feature-cell">🫁 سعة الرئتين</div>
+                    <div class="comparison-cell">3-4 لترات أكسجين/دقيقة</div>
+                    <div class="comparison-cell">5-6 لترات أكسجين/دقيقة</div>
+                </div>
+            </div>
+
+            <div class="energy-chart fade-in">
+                <h3 class="chart-title">سعة "خزان الطاقة" ATP</h3>
+                <div class="chart-container">
+                    <div class="chart-bar normal">
+                        <div class="bar-label">الشخص العادي</div>
+                        <div class="bar-fill" style="width: 40%;">
+                            <span class="bar-value">40%</span>
+                        </div>
+                    </div>
+                    <div class="chart-bar athlete">
+                        <div class="bar-label">الرياضي المحترف</div>
+                        <div class="bar-fill" style="width: 100%;">
+                            <span class="bar-value">100%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flight Hazards Section: أعداء الرحلة -->
+    <section class="hazards-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title hazards-title">أعداء الرحلة - المخاطر التي تعيق الطائرة الحمراء</h2>
+                <p class="hazards-subtitle">تعرّف على ما يهدد كفاءة جسمك</p>
+            </div>
+
+            <div class="hazards-grid">
+                <div class="hazard-card fade-in" data-hazard="dehydration">
+                    <div class="hazard-icon danger">⚠️</div>
+                    <h3 class="hazard-title">الجفاف (Dehydration)</h3>
+                    <p class="hazard-content">
+                        عندما تنقص السوائل، يصبح الدم "طيناً" ثقيلاً يصعب على القلب تحريكه. الطائرات الحمراء تتراص وتفقد قدرتها على التنقل السريع.
+                    </p>
+                    <div class="hazard-impact">💥 التأثير: انخفاض الأداء بنسبة 30%</div>
+                </div>
+
+                <div class="hazard-card fade-in" data-hazard="iron">
+                    <div class="hazard-icon danger">⚠️</div>
+                    <h3 class="hazard-title">نقص الحديد (Iron Deficiency)</h3>
+                    <p class="hazard-content">
+                        الحديد هو "المحرك" الذي يربط الأكسجين بالهيموجلوبين. بدونه، تحمل الطائرات الأكسجين "فارغة" وتفشل في مهمتها.
+                    </p>
+                    <div class="hazard-impact">💥 التأثير: فقر دم وإرهاق مستمر</div>
+                </div>
+
+                <div class="hazard-card fade-in" data-hazard="smoking">
+                    <div class="hazard-icon danger critical">⚠️ ⚠️</div>
+                    <h3 class="hazard-title">التدخين (CO - قرصنة كيميائية)</h3>
+                    <p class="hazard-content">
+                        أول أكسيد الكربون (CO) يلتصق بالهيموجلوبين بقوة 200 مرة أكثر من الأكسجين! إنه "قرصان" يحتل مقاعد الطائرات ويرمي الأكسجين خارجاً.
+                    </p>
+                    <div class="hazard-impact">💥 التأثير: اختناق الخلايا من الأكسجين</div>
+                </div>
+
+                <div class="hazard-card fade-in" data-hazard="stress">
+                    <div class="hazard-icon warning">⚠️</div>
+                    <h3 class="hazard-title">الإجهاد (Stress)</h3>
+                    <p class="hazard-content">
+                        الإجهاد المزمن يرفع الكورتيزول ويقيد الأوعية الدموية، مما يقلل تدفق الدم وفعالية نقل الأكسجين.
+                    </p>
+                    <div class="hazard-impact">💥 التأثير: عدم الاستقرار الكيميائي</div>
+                </div>
+
+                <div class="hazard-card fade-in" data-hazard="lack-sleep">
+                    <div class="hazard-icon warning">⚠️</div>
+                    <h3 class="hazard-title">قلة النوم (Sleep Deprivation)</h3>
+                    <p class="hazard-content">
+                        النوم هو وقت "الصيانة الدورية" للجسم. بدونه، تفشل خلاياك في إصلاح نفسها وتراكم السموم.
+                    </p>
+                    <div class="hazard-impact">💥 التأثير: ضعف المناعة والأداء</div>
+                </div>
+
+                <div class="hazard-card fade-in" data-hazard="bad-diet">
+                    <div class="hazard-icon warning">⚠️</div>
+                    <h3 class="hazard-title">التغذية السيئة (Malnutrition)</h3>
+                    <p class="hazard-content">
+                        بدون الفيتامينات والمعادن الأساسية (B12, الحديد, المغنيسيوم)، لا يمكن للجسم تصنيع ATP أو الهيموجلوبين.
+                    </p>
+                    <div class="hazard-impact">💥 التأثير: شيخوخة مبكرة للخلايا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Lab Section: مختبر التجارب المنزلية -->
+    <section class="home-lab-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title lab-title">مختبر التجارب المنزلية - اختبر نفسك الآن!</h2>
+                <p class="lab-subtitle">طبّق العلم وشاهد كيفية عمل جسمك حقاً</p>
+            </div>
+
+            <div class="experiment-card fade-in">
+                <h3 class="experiment-title">🧪 تحدي: اختبر كفاءة قلبك والتعافي</h3>
+                <p class="experiment-intro">هذا التحدي سيعلمك كيف يتفاعل جسمك مع المجهود والتعافي</p>
+                
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">1️⃣</div>
+                        <div class="step-content">
+                            <h4>قس نبضك الآن (الحالة الطبيعية)</h4>
+                            <p>ضع إصبعك على معصمك أو رقبتك وعد النبضات لمدة 15 ثانية، ثم اضرب في 4. هذا هو نبضك في الراحة (RHR).</p>
+                            <input type="number" class="pulse-input" placeholder="أدخل نبضك (مثال: 72)" id="restingPulse">
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">2️⃣</div>
+                        <div class="step-content">
+                            <h4>قم بتمرين "سكوات" (Squats) لمدة دقيقة كاملة</h4>
+                            <p>ستشعر بقلبك يسرع! هذا ما يحدث عندما يطلب الجسم من الطائرات الحمراء نقل الأكسجين أسرع.</p>
+                            <button class="exercise-button" onclick="startExerciseTimer()">🏃 ابدأ المرحلة الثانية</button>
+                            <div id="exerciseTimer" style="display: none; text-align: center; margin-top: 20px;">
+                                <p style="font-size: 2rem; color: #dc2626; font-weight: bold;" id="timerDisplay">1:00</p>
+                                <p>استمر بالتمرين...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">3️⃣</div>
+                        <div class="step-content">
+                            <h4>قس نبضك مباشرة بعد التمرين</h4>
+                            <p>لا تنتظر! قس النبض فوراً. ستلاحظ ارتفاعاً كبيراً - هذا هو "القلب تحت المجهود".</p>
+                            <input type="number" class="pulse-input" placeholder="أدخل نبضك بعد التمرين" id="exercisePulse">
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">4️⃣</div>
+                        <div class="step-content">
+                            <h4>انتظر دقيقة واحدة ثم قس نبضك مرة أخرى</h4>
+                            <p>هذا يقيس "سرعة التعافي". كلما عاد نبضك أسرع للحالة الطبيعية، كانت "دورة كوري" وكفاءة جسمك أفضل!</p>
+                            <input type="number" class="pulse-input" placeholder="أدخل نبضك بعد الراحة" id="recoveryPulse">
+                            <button class="result-button" onclick="calculateRecovery()">📊 احسب نتيجتك</button>
+                            <div id="recoveryResult" style="display: none; margin-top: 20px; padding: 20px; background: rgba(220, 38, 38, 0.1); border-radius: 12px; border-right: 4px solid #dc2626;">
+                                <p id="resultText"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flight Log Section: سجل الرحلة التاريخي -->
+    <section class="flight-log-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title log-title">سجل الرحلة التاريخي - أبطال الكيمياء الحيوية</h2>
+                <p class="log-subtitle">قصص حقيقية لأجسام حققت المستحيل</p>
+            </div>
+
+            <div class="log-grid">
+                <div class="log-card fade-in">
+                    <div class="log-icon">🏃‍♂️</div>
+                    <h3 class="log-title-card">إليود كيبشوجي - سباق الماراثون</h3>
+                    <div class="log-details">
+                        <p class="record">الرقم القياسي: 2:01:09 ساعة</p>
+                        <p class="description">
+                            كيف حافظ على التوازن الكيميائي المثالي لمدة ساعتين كاملتين؟
+                        </p>
+                        <div class="explanation">
+                            <strong>السر الكيميائي:</strong> 
+                            <ul>
+                                <li>توازن pH مثالي - يحسّن امتصاص الأكسجين</li>
+                                <li>استهلاك كربوهيدرات منظّم - يحافظ على نسبة الجلوكوز</li>
+                                <li>إلكتروليتات متوازنة - تحافظ على تركيز الدم</li>
+                                <li>كفاءة ميتوكندريا فائقة - 99.5% من الطاقة من المسار الهوائي</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="log-card fade-in">
+                    <div class="log-icon">🏔️</div>
+                    <h3 class="log-title-card">التدريب في المرتفعات - سر الأبطال</h3>
+                    <div class="log-details">
+                        <p class="record">الموقع: إثيوبيا وكينيا (2000+ متر)</p>
+                        <p class="description">
+                            لماذا يركض الأبطال في المرتفعات؟
+                        </p>
+                        <div class="explanation">
+                            <strong>التأقلم الكيميائي:</strong>
+                            <ul>
+                                <li>نقص الأكسجين → إشارة حمراء للجسم</li>
+                                <li>الجسم يستجيب برفع إنتاج الإريثروبويتين (EPO)</li>
+                                <li>إنتاج ملايين كريات دم حمراء إضافية</li>
+                                <li>النتيجة: "أسطول طائرات حمراء" ضخم عند العودة للسهول!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="log-card fade-in">
+                    <div class="log-icon">⚡</div>
+                    <h3 class="log-title-card">يوسين بولت - سباق 100 متر</h3>
+                    <div class="log-details">
+                        <p class="record">الرقم القياسي: 9.58 ثانية</p>
+                        <p class="description">
+                            كيف ينفجر جسم بطاقة خارقة في 10 ثوانٍ؟
+                        </p>
+                        <div class="explanation">
+                            <strong>المسار اللاهوائي الفائق:</strong>
+                            <ul>
+                                <li>أول 5 ثوان: كسر فوسفات الكرياتين - انفجار فوري</li>
+                                <li>الثواني 5-10: تحلل الجلوكوز بدون أكسجين - قوة خارقة</li>
+                                <li>عضلات بيضاء عملاقة - ألياف من نوع II محسّنة وراثياً</li>
+                                <li>قيمة VO2max فائقة: 51 مل/كغ/دقيقة!</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="log-card fade-in">
+                    <div class="log-icon">🧗‍♂️</div>
+                    <h3 class="log-title-card">أدموند هيلاري - تسلق إيفيرست</h3>
+                    <div class="log-details">
+                        <p class="record">الارتفاع: 8848 متر (ضغط أكسجين 1/3 فقط)</p>
+                        <p class="description">
+                            كيف يتنفس الجسم في منطقة الموت؟
+                        </p>
+                        <div class="explanation">
+                            <strong>التكيّف القاسي:</strong>
+                            <ul>
+                                <li>زيادة تنفس إرادي - جلب أكسجين أكثر بقوة</li>
+                                <li>تعزيز ربط الأكسجين بالهيموجلوبين (تحول منحنى التشبع)</li>
+                                <li>إنتاج كثيف للهيموجلوبين قبل المحاولة</li>
+                                <li>تقبّل الجسم لنقص أكسجين مزمن دون موت الخلايا</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="world-map-section fade-in">
+                <h3 class="map-title">🌍 خريطة صناعة الأبطال - أماكن تحفة كيميائية</h3>
+                <div class="map-container">
+                    <div class="map-location">
+                        <span class="location-flag">🇪🇹</span>
+                        <span class="location-name">إثيوبيا</span>
+                        <span class="location-desc">أدّاس ونيس - أعظم عدّاي المسافات الطويلة</span>
+                    </div>
+                    <div class="map-location">
+                        <span class="location-flag">🇰🇪</span>
+                        <span class="location-name">كينيا</span>
+                        <span class="location-desc">ريفت فالي - مصنع الماراثونيين</span>
+                    </div>
+                    <div class="map-location">
+                        <span class="location-flag">🇯🇦</span>
+                        <span class="location-name">جاميكا</span>
+                        <span class="location-desc">سباقات سريعة - نسبة عالية من الألياف البيضاء</span>
+                    </div>
+                    <div class="map-location">
+                        <span class="location-flag">🇳🇴</span>
+                        <span class="location-name">النرويج</span>
+                        <span class="location-desc">تدريب بارد - ميتوكندريا أقوى</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glossary Section: قاموس المستكشف الحيوي -->
+    <section class="glossary-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="glossary-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                </div>
+                <h2 class="section-title glossary-title">قاموس المستكشف الحيوي</h2>
+                <p class="glossary-subtitle">لأن كل رحلة تحتاج لغة خاصة.. إليك مفاتيح الكود الكيميائي داخل جسدك</p>
+            </div>
+
+            <div class="glossary-grid">
+                <!-- ATP Card -->
+                <div class="glossary-card fade-in" style="animation-delay: 0.1s;">
+                    <div class="card-header">
+                        <div class="term-icon atp-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10" fill="rgba(220, 38, 38, 0.2)"></circle>
+                                <path d="M12 2v20M17 7l-5-5-5 5M17 17l-5 5-5-5" fill="none" stroke="currentColor" stroke-width="2"></path>
+                            </svg>
+                        </div>
+                        <div class="term-info">
+                            <h3 class="term-name">ATP</h3>
+                            <p class="term-symbol">العملة الكونية</p>
+                        </div>
+                    </div>
+                    <div class="card-divider"></div>
+                    <p class="term-description">هي "البطارية" التي تشحنها الميتوكوندريا؛ بدون تفريغ هذه الشحنة، لن تنقبض ليفة عضلية واحدة في جسدك.</p>
+                    <div class="energy-indicator">
+                        <div class="energy-bar full"></div>
+                    </div>
+                </div>
+
+                <!-- Hemoglobin Card -->
+                <div class="glossary-card fade-in" style="animation-delay: 0.15s;">
+                    <div class="card-header">
+                        <div class="term-icon hemoglobin-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="2"></circle>
+                                <path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" fill="none"></path>
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                            </svg>
+                        </div>
+                        <div class="term-info">
+                            <h3 class="term-name">الهيموجلوبين</h3>
+                            <p class="term-symbol">المغناطيس الكيميائي</p>
+                        </div>
+                    </div>
+                    <div class="card-divider"></div>
+                    <p class="term-description">بروتين ذكي يمتلك انجذاباً مغناطيسياً للأكسجين في الرئتين، لكنه يتحول لـ "طارد" له بمجرد وصوله لنقطة التجمع (العضلة).</p>
+                    <div class="magnet-indicator">
+                        <span class="magnet-dot"></span>
+                        <span class="magnet-dot"></span>
+                    </div>
+                </div>
+
+                <!-- Mitochondria Card -->
+                <div class="glossary-card fade-in" style="animation-delay: 0.2s;">
+                    <div class="card-header">
+                        <div class="term-icon mitochondria-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="4" y="6" width="16" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                                <line x1="12" y1="6" x2="12" y2="18" stroke="currentColor" stroke-width="2"></line>
+                                <circle cx="8" cy="12" r="1.5" fill="currentColor"></circle>
+                                <circle cx="16" cy="12" r="1.5" fill="currentColor"></circle>
+                            </svg>
+                        </div>
+                        <div class="term-info">
+                            <h3 class="term-name">الميتوكوندريا</h3>
+                            <p class="term-symbol">المفاعلات النووية</p>
+                        </div>
+                    </div>
+                    <div class="card-divider"></div>
+                    <p class="term-description">هي المصانع التي لا تنام؛ تأخذ السكر والأكسجين وتحولهما إلى انفجارات طاقة صغيرة تُبقي "الطائرة الحمراء" في حالة حركة.</p>
+                    <div class="reactor-indicator">
+                        <div class="reactor-pulse"></div>
+                    </div>
+                </div>
+
+                <!-- Lactate Card -->
+                <div class="glossary-card fade-in" style="animation-delay: 0.25s;">
+                    <div class="card-header">
+                        <div class="term-icon lactate-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"></path>
+                                <path d="M12 6v6l4 2.4" stroke="currentColor" stroke-width="2"></path>
+                            </svg>
+                        </div>
+                        <div class="term-info">
+                            <h3 class="term-name">اللاكتات</h3>
+                            <p class="term-symbol">رسائل الاستغاثة</p>
+                        </div>
+                    </div>
+                    <div class="card-divider"></div>
+                    <p class="term-description">ليست مجرد فضلات، بل هي وقود بديل يفرزه الجسم عندما يتجاوز المجهود حدود الأكسجين المتاح.</p>
+                    <div class="signal-indicator">
+                        <div class="signal-wave"></div>
+                        <div class="signal-wave" style="animation-delay: 0.2s;"></div>
+                        <div class="signal-wave" style="animation-delay: 0.4s;"></div>
+                    </div>
+                </div>
+
+                <!-- Cori Cycle Card -->
+                <div class="glossary-card fade-in" style="animation-delay: 0.3s;">
+                    <div class="card-header">
+                        <div class="term-icon cycle-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 3a9 9 0 0 1 0 18" fill="none"></path>
+                                <path d="M16 8l3-3m-6 11l3 3" stroke="currentColor" stroke-width="2"></path>
+                            </svg>
+                        </div>
+                        <div class="term-info">
+                            <h3 class="term-name">دورة كوري</h3>
+                            <p class="term-symbol">نظام التدوير</p>
+                        </div>
+                    </div>
+                    <div class="card-divider"></div>
+                    <p class="term-description">عملية إعادة تدوير ذكية يقوم بها الكبد لتحويل "نفايات التعب" (اللاكتات) إلى "وقود ذهبي" (جلوكوز) مرة أخرى.</p>
+                    <div class="cycle-indicator">
+                        <div class="cycle-arrow"></div>
+                    </div>
+                </div>
+
+                <!-- Bonus Card - Science Fact -->
+                <div class="glossary-card bonus-card fade-in" style="animation-delay: 0.35s;">
+                    <div class="bonus-badge">💡 حقيقة علمية</div>
+                    <div class="bonus-content">
+                        <h4>هل تعلم؟</h4>
+                        <p>في كل ثانية، تموت أكثر من 2.4 مليون خلية دم حمراء، وتُنتج نخاع عظمك 2.4 مليون خلية جديدة بدلاً منها. أنت تجدد نفسك حرفياً كل 120 يوم!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glossary-footer fade-in">
+                <p class="footer-text">🔬 تذكر: ما تراه هنا ليس مجرد عملية كيميائية.. بل هو سيمفونية حية تحدث في جسدك الآن!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Section: الخاتمة المحترفة -->
+    <section id="final" class="final-section-new">
+        <div class="final-particles-bg">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="final-gradient-overlay"></div>
+
+        <div class="final-container">
+            <!-- Main Message -->
+            <div class="final-hero fade-in">
+                <div class="completion-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                </div>
+                <h1 class="final-title-main">اكتملت الرحلة.. لكن الاستكشاف مستمر</h1>
+                <p class="final-subtitle-main">نشكرك لأنك كنت مستكشفاً شجاعاً داخل <span class="highlight-red-bold">"الرحلة الحمراء"</span></p>
+            </div>
+
+            <!-- Main Content Card -->
+            <div class="final-content-card fade-in">
+                <div class="content-inner">
+                    <h2 class="content-heading">ما الذي اكتشفناه معاً؟</h2>
+                    
+                    <div class="discovery-grid">
+                        <div class="discovery-item">
+                            <div class="discovery-icon heart-pulse">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </div>
+                            <h3>أسرار القلب</h3>
+                            <p>كيف ينبض محرك الحياة وينقل الطاقة في كل نقطة من جسدك</p>
+                        </div>
+
+                        <div class="discovery-item">
+                            <div class="discovery-icon muscle-flex">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                                </svg>
+                            </div>
+                            <h3>قوة العضلات</h3>
+                            <p>البنية الكيميائية التي تحول النية إلى حركة وقوة خارقة</p>
+                        </div>
+
+                        <div class="discovery-item">
+                            <div class="discovery-icon energy-spark">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                                </svg>
+                            </div>
+                            <h3>مصانع الطاقة</h3>
+                            <p>الميتوكندريا والعمليات الكيميائية التي تشحن حياتك</p>
+                        </div>
+                    </div>
+
+                    <div class="knowledge-message">
+                        <p>تذكر دائماً أن هذه المعرفة هي <strong>قوتك</strong> لتفهم جسمك وتدفعه للأفضل. أنت الآن تمتلك لغة الحياة نفسها!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="final-cta-new fade-in">
+                <button class="continue-button" onclick="scrollToAbout()">
+                    <span class="button-icon">🎮</span>
+                    <span class="button-text">لا تتوقف هنا.. جرب التحديات التفاعلية!</span>
+                </button>
+            </div>
+
+            <!-- Project Info Section -->
+            <div class="project-info fade-in">
+                <div class="info-box about-project">
+                    <div class="info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 6v6m0 0v6m0-6h6m0 0h6m-6-6H6m0 0H0"></path>
+                        </svg>
+                    </div>
+                    <div class="info-content">
+                        <h3>عن المشروع</h3>
+                        <p>هذا الموقع ليس مجرد صفحات رقمية، بل هو ثمرة شغف وعمل مُتفانٍ قدمته عقول مبدعة من طلبة دفعة البيوكيمياء الحيوية و التطبيقية لسنة 2025/2026:</p>
+                        <h4 class="program-name">Master 1 biochimie appliquée 2025/2026</h4>
+                        <p class="project-mission">الذين آمنوا بأن العلم أمانة، فحولوا تعقيدات الكيمياء الحيوية إلى رحلة بصرية تلامس القلوب وتُنير العقول. فخورون بتقديم هذا العمل كرسالة توعوية تجمع بين دقة البحث وجمال العرض.</p>
+                    </div>
+                </div>
+
+                <div class="info-box developer-credit">
+                    <div class="info-icon developer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            <circle cx="9" cy="10" r="1"></circle>
+                            <circle cx="12" cy="10" r="1"></circle>
+                            <circle cx="15" cy="10" r="1"></circle>
+                        </svg>
+                    </div>
+                    <div class="info-content">
+                        <h3>بصمة المطور</h3>
+                        <h4 class="developer-name">صالحي أشرف الدين</h4>
+                        <p>تم تصميم وهندسة هذه التجربة الرقمية بمزيج بين منطق البرمجة وشغف الكيمياء الحيوية</p>
+                        <div class="developer-contact-icons">
+                            <a href="https://t.me/Achref1234567" target="_blank" rel="noopener noreferrer" title="Telegram">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10-10-4.477-10-10 4.477-10 10-10zm-2.5 10.5c0 .828.672 1.5 1.5 1.5s1.5-.672 1.5-1.5-.672-1.5-1.5-1.5-1.5.672-1.5 1.5zm-4.5 0c0 .828.672 1.5 1.5 1.5s1.5-.672 1.5-1.5-.672-1.5-1.5-1.5-1.5.672-1.5 1.5z"/>
+                                    <path d="M9.5 15.5c0 1.104.896 2 2 2s2-.896 2-2"/>
+                                </svg>
+                            </a>
+                            <a href="mailto:salhiachref822@gmail.com" title="Gmail">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Message -->
+            <div class="final-message-footer fade-in">
+                <p>🔬 <strong>تذكر:</strong> كل نبضة قلب، كل نَفَس، كل حركة عضلة هي أوركسترا كيميائية معقدة وجميلة في نفس الوقت.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
